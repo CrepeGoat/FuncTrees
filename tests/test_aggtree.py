@@ -25,8 +25,7 @@ def test_AggregationTree_make_leaf_indices():
 @pytest.mark.skip("unimplemented")
 def test_AggregationTree_init():
     aggtree = mock.Mock(spec=AggregationArray)
-    AggregationArray.__init__(aggtree, length=17, dtype=np.float64,
-                             agg_func=np.add)
+    AggregationArray.__init__(aggtree, length=17, dtype=np.float64, agg_func=np.add)
     pass
 
 
@@ -37,12 +36,15 @@ def test_AggregationTree_root_path_indices():
         index_dtype=np.int64,
     )
 
-    assert (AggregationArray._root_path_indices(aggtree, 5)
-            == np.array([5, 2, 1])).all()
-    assert (AggregationArray._root_path_indices(aggtree, 6)
-            == np.array([6, 3, 1])).all()
-    assert (AggregationArray._root_path_indices(aggtree, 14)
-            == np.array([14, 7, 3, 1])).all()
+    assert (
+        AggregationArray._root_path_indices(aggtree, 5) == np.array([5, 2, 1])
+    ).all()
+    assert (
+        AggregationArray._root_path_indices(aggtree, 6) == np.array([6, 3, 1])
+    ).all()
+    assert (
+        AggregationArray._root_path_indices(aggtree, 14) == np.array([14, 7, 3, 1])
+    ).all()
 
 
 def test_AggregationTree_all():

@@ -4,14 +4,16 @@ from setuptools import setup
 
 setup(
     # Metadata
-    name='FuncTrees',
-    version='0.1',
-    description=('Sequence containers for rapidly applying associative'
-                 ' operations over continuous ranges'),
-    author='CrepeGoat',
+    name="FuncTrees",
+    version="0.1",
+    description=(
+        "Sequence containers for rapidly applying associative"
+        " operations over continuous ranges"
+    ),
+    author="CrepeGoat",
     # Contents
-    packages=['aggtree'],
+    packages=["aggtree"],
     # Dependencies
-    install_requires='numpy'.split(),
-    tests_requires=['pytest'],
+    install_requires="numpy".split(),
+    tests_requires=["pytest"],
 )
